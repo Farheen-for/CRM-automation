@@ -31,10 +31,19 @@ public class Homepage {
 	private WebElement adminimg;
 	@FindBy(xpath = "//a[text()='Sign Out']")
 	private WebElement signoutlink;
+	@FindBy(xpath = "//a[text()='Calendar']")
+	private WebElement calendarlink;
+	
+	
 	//object encapsulation
 	public WebDriver getDriver() {
 		return driver;
 	}
+	
+	public WebElement getCalendarlink() {
+		return calendarlink;
+	}
+
 	public WebElement getOrglink() {
 		return orglink;
 	}

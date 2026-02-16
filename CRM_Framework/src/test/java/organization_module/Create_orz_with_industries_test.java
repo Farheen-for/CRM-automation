@@ -10,12 +10,8 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.testng.annotations.Test;
 
 import baseclassutility.Baseclass1;
-import crm.ObjectRepository.CNOrgpage;
-import crm.ObjectRepository.Homepage;
-import crm.ObjectRepository.OrgInfoPage;
-import crm.ObjectRepository.Orgpage;
 
-public class Create_orz_with_industries_test extends Baseclass1 {
+public class Create_orz_with_industries_test {
 //	@Test
 //	public void Create_orz_with_industries() throws Throwable, IOException {
 //
